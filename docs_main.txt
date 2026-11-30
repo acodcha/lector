@@ -732,7 +732,7 @@
 /// - Boolean arguments are always false by default and cannot specify default values. For example, `lector::SingularArgument<Label::Help, bool>{ {"-h"}, "Help.", true }` throws an exception because `true` was specified as a default value.
 /// - A repeatable positional argument cannot be mixed with other positional arguments. For example, a `lector::Arguments` constructed from `lector::RepeatableArgument<Label::Tolerances>{"List of tolerances."}` and `lector::SingularArgument<Label::OutputDirectory>{"Output directory."}` throws an exception because the first is repeatable and both are positional.
 ///
-/// The following checks are performed when parsing command line arguments with the `lector::Arguments::parse()` method. These examples use the code from the [§1. Introduction](#1-introduction) section:
+/// The following checks are performed when parsing command line arguments with the `lector::Arguments::parse()` method. These examples use the code from the \ref introduction "§1. Introduction" section:
 ///
 /// - Duplicated arguments. For example, `path/to/my_application --output_directory /tmp --output_directory /home` throws an exception because the argument `--output_directory <path>` is duplicated.
 /// - Invalid argument values. For example, `path/to/my_application --output_directory /tmp --iterations hello` throws an exception because `hello` is not a valid value for the argument `--iterations <number>`.
